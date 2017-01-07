@@ -1,3 +1,11 @@
+## Version 0.0.5 (07.01.17)
+### Major Changes and Enhancements
+* [#46](https://github.com/jokade/angulate2/issues/46): support custom pipes
+* [#51](https://github.com/jokade/angulate2/issues/51): provide basic scalatags
+* [#52](https://github.com/jokade/angulate2/issues/52): add `@Routes` extension
+* [#53](https://github.com/jokade/angulate2/issues/53): support animations
+* various updates to the `router` package
+
 ## Version 0.0.4 (30.12.16)
 ### Major Changes and Enhancements
 * [#49](https://github.com/jokade/angulate2/issues/49): support `HostBinding`
